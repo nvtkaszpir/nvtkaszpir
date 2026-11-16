@@ -102,6 +102,9 @@ Below is what I do for a living:
 Of course a lot of code goes to other private repos owned by the clients,
 unless things could go to upstream repos, so publicly available stuff on my
 GitHub is usually related to hobbies. Some repos you may be interested in:
+* [Prusa Buddy Camera addons](https://github.com/nvtkaszpir/prusa-buddy-camera-addons) - Rsync, SSH, lighttpd and other tiny addons
+  
+* [MiniSkidi](https://github.com/nvtkaszpir/miniskidi) - remake of the miniskidi, need to make a hardware to finish it, maybe around xmas 2026
 
 * [cs-mikrotik-bouncer-alt](https://github.com/nvtkaszpir/cs-mikrotik-bouncer-alt) - CrowdSec bouncer for MikroTik devices
 
