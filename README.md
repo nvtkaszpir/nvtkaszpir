@@ -5,7 +5,7 @@ How to reach me, don't expect a reply though:
 
 * kaszpir at google.com - preferred communication channel
 * Slack: `_KaszpiR_` @ kubernetes on `#pl-users` channel, [link](https://kubernetes.slack.com/archives/C4W6MFCEB)
-* Discord - [Quake.World](http://discord.quake.world/) nick: `_KaszpiR_`
+* Discord - nick: `_KaszpiR_` you can find me on offciail Prusa Discord or unofficial Prusa Discord, [Quake.World](http://discord.quake.world/) and some other places, I use the same nick everywhere
   but make sure to highlight me or message me directly
 * [LinkedIn](https://www.linkedin.com/in/%F0%9F%90%BB-micha%C5%82-socho%C5%84-46724233/)
 
