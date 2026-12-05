@@ -1,4 +1,4 @@
-# More about me
+# About me
 
 Hi, I'm Michał, or in just call me Mike.
 How to reach me, don't expect a reply though:
